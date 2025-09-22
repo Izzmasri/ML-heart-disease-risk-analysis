@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1-score,Best_Params
+Logistic Regression,0.6666666666666666,0.6057870370370371,0.6666666666666666,0.630745415575137,"{'C': 10, 'penalty': 'l2', 'solver': 'lbfgs'}"
+Decision Tree,0.45,0.4223737373737374,0.45,0.4339123242349049,"{'min_samples_split': 10, 'min_samples_leaf': 4, 'max_depth': None}"
+Random Forest,0.55,0.4641071428571429,0.55,0.4998148148148148,"{'max_depth': 7, 'min_samples_leaf': 1, 'min_samples_split': 2, 'n_estimators': 50}"
+SVM,0.5666666666666667,0.46670940170940167,0.5666666666666667,0.5111273978713913,"{'kernel': 'linear', 'gamma': 'auto', 'C': 1}"
